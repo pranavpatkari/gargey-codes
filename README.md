@@ -2,7 +2,9 @@
 
 A Gargey the Boss spin-off that teaches coding with the 80/20 rule. It has **6 learning paths**: Python + FastAPI, JavaScript + React, Node.js + Express, Java, AI & ML and Oracle SQL, each with certification-style exam practice. It focuses on: the 20% of each topic you use 80% of the time, drilled until it sticks.
 
-Version 1.60. Read CODE_GUIDE.md for a one-page tour of the code.
+**Latest app: 1.67** (`linux/` for Linux, `dist/GargeyCodes.apk` for Android). The source code in this repo is still version 1.60, so building from it gives 1.60.
+
+Read CODE_GUIDE.md for a one-page tour of the code.
 
 ## What's inside
 

@@ -4,7 +4,7 @@ set -e
 SRC="$(cd "$(dirname "$(readlink -f "$0")")" && pwd)"
 DEST="${XDG_DATA_HOME:-$HOME/.local/share}/gargey-codes/app"
 mkdir -p "$DEST" "$HOME/.local/bin" "${XDG_DATA_HOME:-$HOME/.local/share}/applications" "${XDG_DATA_HOME:-$HOME/.local/share}/icons/hicolor/192x192/apps"
-cp "$SRC/index.html" "$SRC/run.sh" "$SRC/gargey-codes.png" "$DEST/"
+cp "$SRC/index.html" "$SRC/run.sh" "$SRC/judge.py" "$SRC/gargey-codes.png" "$DEST/"
 chmod +x "$DEST/run.sh"
 ln -sf "$DEST/run.sh" "$HOME/.local/bin/gargey-codes"
 cp "$SRC/gargey-codes.png" "${XDG_DATA_HOME:-$HOME/.local/share}/icons/hicolor/192x192/apps/gargey-codes.png"
