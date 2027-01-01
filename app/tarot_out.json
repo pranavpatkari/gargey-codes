@@ -1,0 +1,207 @@
+{
+ "tr1_fool": {
+  "out": "pair for 9: (1, 3)\nbig test, 2000 stones: (1998, 1999) | qi spent: 1999000",
+  "qi": 1999000
+ },
+ "tr1_fool_s2": "(1, 3)",
+ "tr1_magician": {
+  "out": "pair for 9: (1, 3)\nbig test, 2000 stones: (1998, 1999) | qi spent: 2000",
+  "qi": 2000
+ },
+ "tr1_magician_s2": "(1, 3)",
+ "tr1_lovers": {
+  "out": "pair for 9: (1, 3)\nbig test, 2000 stones: (1998, 1999) | qi spent: 3998",
+  "qi": 3998
+ },
+ "tr1_lovers_s2": "True False",
+ "tr1_tower": {
+  "out": "pair for 9: (1, 3)\nbig test, 2000 stones: (1998, 1999) | qi spent: 3996001",
+  "qi": 3996001
+ },
+ "tr1_tower_s2": "7 2 11",
+ "tr2_fool": {
+  "out": "impostor id: 8\nbig test, 3001 disciples: 2999 | qi spent: 4501500",
+  "qi": 4501500
+ },
+ "tr2_fool_s2": "8",
+ "tr2_hermit": {
+  "out": "impostor id: 8\nbig test, 3001 disciples: 2999 | qi spent: 6000",
+  "qi": 6000
+ },
+ "tr2_hermit_s2": "8",
+ "tr2_star": {
+  "out": "impostor id: 8\nbig test, 3001 disciples: 2999 | qi spent: 3001",
+  "qi": 3001
+ },
+ "tr2_star_s2": "8",
+ "tr2_wheel": {
+  "out": "impostor id: 8\nbig test, 3001 disciples: 2999 | qi spent: 6002",
+  "qi": 6002
+ },
+ "tr2_wheel_s2": "8",
+ "tr3_emperor": {
+  "out": "decoded: ['rizz', 'is', 'the', 'dao']\nbig test, 500 words: [499, 498, 497] | qi spent: 1000",
+  "qi": 1000
+ },
+ "tr3_emperor_s2": "['rizz', 'is', 'the', 'dao']",
+ "tr3_justice": {
+  "out": "decoded: ['rizz', 'is', 'the', 'dao']\nbig test, 500 words: [499, 498, 497] | qi spent: 250",
+  "qi": 250
+ },
+ "tr3_justice_s2": "['rizz', 'is', 'the', 'dao']",
+ "tr3_hanged": {
+  "out": "decoded: ['rizz', 'is', 'the', 'dao']\nbig test, 500 words: [499, 498, 497] | qi spent: 500",
+  "qi": 500
+ },
+ "tr3_hanged_s2": "is the dao",
+ "tr3_death": {
+  "out": "decoded: ['rizz', 'is', 'the', 'dao']\nbig test, 500 words: [499, 498, 497] | qi spent: 250",
+  "qi": 250
+ },
+ "tr3_death_s2": "[4, 3, 2, 1]",
+ "tr4_fool": {
+  "out": "3rd strongest: 70\nbig test, 5000 fighters, k = 10: 4993 | qi spent: 72365",
+  "qi": 72365
+ },
+ "tr4_fool_s2": "70",
+ "tr4_chariot": {
+  "out": "3rd strongest: 70\nbig test, 5000 fighters, k = 10: 4993 | qi spent: 54963",
+  "qi": 54963
+ },
+ "tr4_chariot_s2": "70",
+ "tr4_priestess": {
+  "out": "3rd strongest: 70\nbig test, 5000 fighters, k = 10: 4993 | qi spent: 34866",
+  "qi": 34866
+ },
+ "tr4_priestess_s2": "70",
+ "tr5_sun": {
+  "out": "racecar: True | sigma: False\nbig test, 3001 letters: True | qi spent: 6002",
+  "qi": 6002
+ },
+ "tr5_sun_s2": "True False",
+ "tr5_temperance": {
+  "out": "racecar: True | sigma: False\nbig test, 3001 letters: True | qi spent: 1500",
+  "qi": 1500
+ },
+ "tr5_temperance_s2": "True False",
+ "tr5_empress": {
+  "out": "racecar: True | sigma: False\nbig test, 3001 letters: True | qi spent: 4501",
+  "qi": 4501
+ },
+ "tr5_empress_s2": "True False",
+ "tr6_fool": {
+  "out": "index of 42: 4\nbig test, 100000 scrolls: 99999 | qi spent: 100000",
+  "qi": 100000
+ },
+ "tr6_fool_s2": "4 -1",
+ "tr6_world": {
+  "out": "index of 42: 4\nbig test, 100000 scrolls: 99999 | qi spent: 17",
+  "qi": 17
+ },
+ "tr6_world_s2": "4",
+ "tr6_judgement": {
+  "out": "index of 42: 4\nbig test, 100000 scrolls: 99999 | qi spent: 100001",
+  "qi": 100001
+ },
+ "tr6_judgement_s2": "4 -1",
+ "tr7_emperor": {
+  "out": "({[]}): True | ([)]: False\nbig test, 3000 seals: True | qi spent: 3000",
+  "qi": 3000
+ },
+ "tr7_emperor_s2": "True False",
+ "tr7_fool": {
+  "out": "({[]}): True | ([)]: False\nbig test, 3000 seals: True | qi spent: 6754500",
+  "qi": 6754500
+ },
+ "tr7_fool_s2": "True False",
+ "tr7_devil": {
+  "out": "({[]}): True | ([)]: True\nbig test, 3000 seals: True | qi spent: 3000",
+  "qi": 3000
+ },
+ "tr7_devil_s2": "True False",
+ "tr8_fool": {
+  "out": "ways to climb 5 stairs: 8\nbig test, 25 stairs: 121393 | qi spent: 242785",
+  "qi": 242785
+ },
+ "tr8_fool_s2": "8",
+ "tr8_magician": {
+  "out": "ways to climb 5 stairs: 8\nbig test, 25 stairs: 121393 | qi spent: 49",
+  "qi": 49
+ },
+ "tr8_magician_s2": "1346269",
+ "tr8_strength": {
+  "out": "ways to climb 5 stairs: 8\nbig test, 25 stairs: 121393 | qi spent: 24",
+  "qi": 24
+ },
+ "tr8_strength_s2": "[1, 1, 2, 3, 5, 8]",
+ "tr8_moon": {
+  "out": "ways to climb 5 stairs: 8\nbig test, 25 stairs: 121393 | qi spent: 24",
+  "qi": 24
+ },
+ "tr8_moon_s2": "8",
+ "tr9_fool": {
+  "out": "strongest vein: 6\nbig test, 2000 segments: 124 | qi spent: 2001000",
+  "qi": 2001000
+ },
+ "tr9_fool_s2": "6",
+ "tr9_hierophant": {
+  "out": "strongest vein: 6\nbig test, 2000 segments: 124 | qi spent: 4000",
+  "qi": 4000
+ },
+ "tr9_hierophant_s2": "[0, 3, 2, 6]",
+ "tr9_wheel": {
+  "out": "strongest vein: 6\nbig test, 2000 segments: 124 | qi spent: 2000",
+  "qi": 2000
+ },
+ "tr9_wheel_s2": "6 -1",
+ "tr10_fool": {
+  "out": "listen/silent: True | rizz/rizzz: False\nbig test, 3000 letters: True | qi spent: 2253000",
+  "qi": 2253000
+ },
+ "tr10_fool_s2": "False True",
+ "tr10_chariot": {
+  "out": "listen/silent: True | rizz/rizzz: False\nbig test, 3000 letters: True | qi spent: 10498",
+  "qi": 10498
+ },
+ "tr10_chariot_s2": "True False",
+ "tr10_magician": {
+  "out": "listen/silent: True | rizz/rizzz: False\nbig test, 3000 letters: True | qi spent: 6000",
+  "qi": 6000
+ },
+ "tr10_magician_s2": "{'r': 1, 'i': 1, 'z': 2}",
+ "tr10_wheel": {
+  "out": "listen/silent: True | rizz/rizzz: False\nbig test, 3000 letters: True | qi spent: 3026",
+  "qi": 3026
+ },
+ "tr10_wheel_s2": "True False",
+ "tr11_moon": {
+  "out": "islands in the sky: 3\nbig test, 60x60 sky: 200 | qi spent: 5400",
+  "qi": 5400
+ },
+ "tr11_moon_s2": "['000', '000', '001']",
+ "tr11_star": {
+  "out": "islands in the sky: 3\nbig test, 60x60 sky: 200 | qi spent: 5400",
+  "qi": 5400
+ },
+ "tr11_star_s2": "[(0, 0), (0, 1)]",
+ "tr11_lovers": {
+  "out": "islands in the sky: 3\nbig test, 60x60 sky: 200 | qi spent: 6400",
+  "qi": 6400
+ },
+ "tr11_lovers_s2": "True",
+ "tr12_magician": {
+  "out": "sect leader: Gargey\nbig test, 3000 votes: Gargey | qi spent: 2252",
+  "qi": 2252
+ },
+ "tr12_magician_s2": "Gargey",
+ "tr12_hermit": {
+  "out": "sect leader: Gargey\nbig test, 3000 votes: Gargey | qi spent: 15203",
+  "qi": 15203
+ },
+ "tr12_hermit_s2": "Gargey",
+ "tr12_justice": {
+  "out": "sect leader: Gargey\nbig test, 3000 votes: Gargey | qi spent: 3000",
+  "qi": 3000
+ },
+ "tr12_justice_s2": "Gargey"
+}

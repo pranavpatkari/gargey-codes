@@ -1,0 +1,277 @@
+{
+ "fd1": {
+  "py": "Hello\nGargey is learning to code",
+  "cpp": "Hello\nGargey is learning to code",
+  "java": "Hello\nGargey is learning to code"
+ },
+ "fd1_s4": {
+  "py": "Hello Gargey",
+  "cpp": "Hello Gargey",
+  "java": "Hello Gargey"
+ },
+ "fd2": {
+  "py": "score: 10",
+  "cpp": "score: 10",
+  "java": "score: 10"
+ },
+ "fd2_s3": {
+  "py": "200",
+  "cpp": "200",
+  "java": "200"
+ },
+ "fd2_s4": {
+  "py": "6",
+  "cpp": "6",
+  "java": "6"
+ },
+ "fd3": {
+  "py": "<class 'int'> <class 'float'> <class 'str'> <class 'bool'>\n0.30000000000000004",
+  "cpp": "4 8 8 1\nnot equal",
+  "java": "2147483647 9223372036854775807\n0.30000000000000004"
+ },
+ "fd3_s4": {
+  "py": "65",
+  "cpp": "65",
+  "java": "65"
+ },
+ "fd3_s5": {
+  "py": "2.5",
+  "cpp": "2.5",
+  "java": "2.5"
+ },
+ "fd4": {
+  "py": "Gargey scored 91.46",
+  "cpp": "Gargey scored 91.46\nmarks: 87, grade: A",
+  "java": "Gargey scored 91.46"
+ },
+ "fd4_s3": {
+  "py": "3.14",
+  "cpp": "3.14",
+  "java": "3.14"
+ },
+ "fd4_s4": {
+  "py": "21",
+  "cpp": "21",
+  "java": "21"
+ },
+ "fd5": {
+  "py": "1 True False",
+  "cpp": "1 1 0",
+  "java": "1 true false"
+ },
+ "fd5_s4": {
+  "py": "even",
+  "cpp": "even",
+  "java": "even"
+ },
+ "fd5_s5": {
+  "py": "five",
+  "cpp": "not five",
+  "java": "not five"
+ },
+ "fd6": {
+  "py": "C",
+  "cpp": "C",
+  "java": "C"
+ },
+ "fd6_s4": {
+  "py": "2024 leap\n1900 not leap\n2000 leap",
+  "cpp": "2024 leap\n1900 not leap\n2000 leap",
+  "java": "2024 leap\n1900 not leap\n2000 leap"
+ },
+ "fd6_s5": {
+  "py": "distinction",
+  "cpp": "distinction",
+  "java": "distinction"
+ },
+ "fd7": {
+  "py": "up 1\nup 2\nup 3\ndown 3\ndown 2\ndown 1",
+  "cpp": "up 1\nup 2\nup 3\ndown 3\ndown 2\ndown 1",
+  "java": "up 1\nup 2\nup 3\ndown 3\ndown 2\ndown 1"
+ },
+ "fd7_s3": {
+  "py": "rizz\nis\nthe\ndao",
+  "cpp": "rizz\nis\nthe\ndao",
+  "java": "rizz\nis\nthe\ndao"
+ },
+ "fd7_s4": {
+  "py": "8",
+  "cpp": "8",
+  "java": "8"
+ },
+ "fd8": {
+  "py": "12",
+  "cpp": "12",
+  "java": "12"
+ },
+ "fd8_s3": {
+  "py": "12",
+  "cpp": "12",
+  "java": "12"
+ },
+ "fd8_s4": {
+  "py": "6",
+  "cpp": "6",
+  "java": "6"
+ },
+ "fd9": {
+  "py": "120",
+  "cpp": "120",
+  "java": "120"
+ },
+ "fd9_s3": {
+  "py": "1024",
+  "cpp": "1024",
+  "java": "1024"
+ },
+ "fd9_s4": {
+  "py": "24",
+  "cpp": "24",
+  "java": "24"
+ },
+ "fd10": {
+  "py": "[10, 20, 30, 40] 4 10 40\nRIZZ zzir",
+  "cpp": "4 10 40\nRizz 4",
+  "java": "3 10 30\nRIZZ zzir"
+ },
+ "fd10_s3": {
+  "py": "27",
+  "cpp": "27",
+  "java": "27"
+ },
+ "fd10_s4": {
+  "py": "Jizz",
+  "cpp": "hello 5",
+  "java": "same text"
+ },
+ "fd11": {
+  "py": "[1, 2, 3] [1, 2]",
+  "cpp": "10",
+  "java": "99 1"
+ },
+ "fd11_s3": {
+  "py": "5 9",
+  "cpp": "5 9",
+  "java": "5 9"
+ },
+ "fd11_s4": {
+  "py": "[1]",
+  "cpp": "1",
+  "java": "[1]"
+ },
+ "fd12": {
+  "py": "plate2 ['plate1']",
+  "cpp": "plate2 2\nplate1",
+  "java": "plate2 [plate1]"
+ },
+ "fd12_s2": {
+  "py": "[1, 2, 7]",
+  "cpp": "7 2",
+  "java": "7 2"
+ },
+ "fd12_s3": {
+  "py": "empty",
+  "cpp": "empty",
+  "java": "empty"
+ },
+ "fd13": {
+  "py": "5 3 8",
+  "cpp": "5 3 8",
+  "java": "5 3 8"
+ },
+ "fd13_s3": {
+  "py": "3\n5\n8",
+  "cpp": "3 5 8 ",
+  "java": "3 5 8 "
+ },
+ "fd14": {
+  "py": "debug: total = 21 count = 3\n7.0",
+  "cpp": "debug: total = 21 count = 3\n7",
+  "java": "debug: total = 21 count = 3\n7.0"
+ },
+ "fd14_s4": {
+  "py": "-2",
+  "cpp": "-2",
+  "java": "-2"
+ },
+ "fd15": {
+  "py": "user: gargey\ndomain: sect.dev\npadded | ['a', 'b', 'c']",
+  "cpp": "user: gargey\ndomain: sect.dev",
+  "java": "user: gargey\ndomain: sect.dev\npadded | a+b+c"
+ },
+ "fd15_s3": {
+  "py": "sect.dev",
+  "cpp": "sect.dev",
+  "java": "sect.dev"
+ },
+ "fd15_s5": {
+  "py": "Gar",
+  "cpp": "Gar",
+  "java": "Gar"
+ },
+ "fd16": {
+  "py": "Gargey 22 17.0\n21 12 2026",
+  "cpp": "21/12/2026\n60 43 7!",
+  "java": "Gargey 22 17.0"
+ },
+ "fd16_s3": {
+  "py": "22",
+  "cpp": "22",
+  "java": "22"
+ },
+ "fd16_s4": {
+  "py": "21/12/2026",
+  "cpp": "21/12/2026",
+  "java": "21/12/2026"
+ },
+ "fd16_s5": {
+  "py": "Level 9",
+  "cpp": "Level 9",
+  "java": "Total: 5"
+ },
+ "dr1_s1": {
+  "py": "942",
+  "cpp": "942",
+  "java": "[9, 4, 2]"
+ },
+ "dr2_s1": {
+  "py": "daily",
+  "cpp": "daily",
+  "java": "daily"
+ },
+ "dr3_s1": {
+  "py": "LED",
+  "cpp": "LED",
+  "java": "LED"
+ },
+ "dr4_s1": {
+  "py": "['#gate', '#dsa', '#sigma']",
+  "cpp": "#gate #dsa #sigma ",
+  "java": "[#gate, #dsa, #sigma]"
+ },
+ "dr6_s1": {
+  "py": "w",
+  "cpp": "w",
+  "java": "w"
+ },
+ "dr7_s1": {
+  "py": "9 sigma",
+  "cpp": "9 sigma",
+  "java": "9 sigma"
+ },
+ "dr8_s1": {
+  "py": "rizz 3",
+  "cpp": "rizz 3",
+  "java": "rizz 3"
+ },
+ "dr9_s1": {
+  "py": "{'a': ['apple', 'avocado'], 'b': ['banana', 'blueberry'], 'c': ['cherry']}",
+  "cpp": "a: apple avocado\nb: banana blueberry\nc: cherry",
+  "java": "{a=[apple, avocado], b=[banana, blueberry], c=[cherry]}"
+ },
+ "dr10_s1": {
+  "py": "progamin",
+  "cpp": "progamin",
+  "java": "progamin"
+ }
+}

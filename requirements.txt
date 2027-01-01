@@ -1,0 +1,9 @@
+cryptography
+# only for app/verify.py:
+fastapi
+sqlmodel
+httpx
+pyjwt
+pwdlib[argon2]
+sqlglot  # only for app/verify3.py
+playwright  # only for tests/economy_test.py

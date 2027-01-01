@@ -1,0 +1,892 @@
+{
+ "tr1_fool": {
+  "cpp": {
+   "out": "pair for 9: (1, 3)\nbig test, 2000 stones: (1998, 1999) | qi spent: 1999000",
+   "qi": 1999000
+  },
+  "java": {
+   "out": "pair for 9: (1, 3)\nbig test, 2000 stones: (1998, 1999) | qi spent: 1999000",
+   "qi": 1999000
+  }
+ },
+ "tr1_magician": {
+  "cpp": {
+   "out": "pair for 9: (1, 3)\nbig test, 2000 stones: (1998, 1999) | qi spent: 2000",
+   "qi": 2000
+  },
+  "java": {
+   "out": "pair for 9: (1, 3)\nbig test, 2000 stones: (1998, 1999) | qi spent: 2000",
+   "qi": 2000
+  }
+ },
+ "tr1_lovers": {
+  "cpp": {
+   "out": "pair for 9: (1, 3)\nbig test, 2000 stones: (1998, 1999) | qi spent: 26218",
+   "qi": 26218
+  },
+  "java": {
+   "out": "pair for 9: (1, 3)\nbig test, 2000 stones: (1998, 1999) | qi spent: 3998",
+   "qi": 3998
+  }
+ },
+ "tr1_tower": {
+  "cpp": {
+   "out": "pair for 9: (1, 3)\nbig test, 2000 stones: (1998, 1999) | qi spent: 3996001",
+   "qi": 3996001
+  },
+  "java": {
+   "out": "pair for 9: (1, 3)\nbig test, 2000 stones: (1998, 1999) | qi spent: 3996001",
+   "qi": 3996001
+  }
+ },
+ "tr2_fool": {
+  "cpp": {
+   "out": "impostor id: 8\nbig test, 3001 disciples: 2999 | qi spent: 4501500",
+   "qi": 4501500
+  },
+  "java": {
+   "out": "impostor id: 8\nbig test, 3001 disciples: 2999 | qi spent: 4501500",
+   "qi": 4501500
+  }
+ },
+ "tr2_hermit": {
+  "cpp": {
+   "out": "impostor id: 8\nbig test, 3001 disciples: 2999 | qi spent: 43948",
+   "qi": 43948
+  },
+  "java": {
+   "out": "impostor id: 8\nbig test, 3001 disciples: 2999 | qi spent: 6000",
+   "qi": 6000
+  }
+ },
+ "tr2_star": {
+  "cpp": {
+   "out": "impostor id: 8\nbig test, 3001 disciples: 2999 | qi spent: 3001",
+   "qi": 3001
+  },
+  "java": {
+   "out": "impostor id: 8\nbig test, 3001 disciples: 2999 | qi spent: 3001",
+   "qi": 3001
+  }
+ },
+ "tr2_wheel": {
+  "cpp": {
+   "out": "impostor id: 8\nbig test, 3001 disciples: 2999 | qi spent: 6002",
+   "qi": 6002
+  },
+  "java": {
+   "out": "impostor id: 8\nbig test, 3001 disciples: 2999 | qi spent: 6002",
+   "qi": 6002
+  }
+ },
+ "tr3_emperor": {
+  "cpp": {
+   "out": "decoded: [rizz, is, the, dao]\nbig test, 500 words: [499, 498, 497] | qi spent: 1000",
+   "qi": 1000
+  },
+  "java": {
+   "out": "decoded: [rizz, is, the, dao]\nbig test, 500 words: [499, 498, 497] | qi spent: 1000",
+   "qi": 1000
+  }
+ },
+ "tr3_justice": {
+  "cpp": {
+   "out": "decoded: [rizz, is, the, dao]\nbig test, 500 words: [499, 498, 497] | qi spent: 250",
+   "qi": 250
+  },
+  "java": {
+   "out": "decoded: [rizz, is, the, dao]\nbig test, 500 words: [499, 498, 497] | qi spent: 250",
+   "qi": 250
+  }
+ },
+ "tr3_hanged": {
+  "cpp": {
+   "out": "decoded: [rizz, is, the, dao]\nbig test, 500 words: [499, 498, 497] | qi spent: 500",
+   "qi": 500
+  },
+  "java": {
+   "out": "decoded: [rizz, is, the, dao]\nbig test, 500 words: [499, 498, 497] | qi spent: 500",
+   "qi": 500
+  }
+ },
+ "tr3_death": {
+  "cpp": {
+   "out": "decoded: [rizz, is, the, dao]\nbig test, 500 words: [499, 498, 497] | qi spent: 250",
+   "qi": 250
+  },
+  "java": {
+   "out": "decoded: [rizz, is, the, dao]\nbig test, 500 words: [499, 498, 497] | qi spent: 250",
+   "qi": 250
+  }
+ },
+ "tr4_fool": {
+  "cpp": {
+   "out": "3rd strongest: 70\nbig test, 5000 fighters, k = 10: 4993 | qi spent: 49945",
+   "qi": 49945
+  },
+  "java": {
+   "out": "3rd strongest: 70\nbig test, 5000 fighters, k = 10: 4993 | qi spent: 49945",
+   "qi": 49945
+  }
+ },
+ "tr4_chariot": {
+  "cpp": {
+   "out": "3rd strongest: 70\nbig test, 5000 fighters, k = 10: 4993 | qi spent: 72483",
+   "qi": 72483
+  },
+  "java": {
+   "out": "3rd strongest: 70\nbig test, 5000 fighters, k = 10: 4993 | qi spent: 55470",
+   "qi": 55470
+  }
+ },
+ "tr4_priestess": {
+  "cpp": {
+   "out": "3rd strongest: 70\nbig test, 5000 fighters, k = 10: 4993 | qi spent: 34866",
+   "qi": 34866
+  },
+  "java": {
+   "out": "3rd strongest: 70\nbig test, 5000 fighters, k = 10: 4993 | qi spent: 39862",
+   "qi": 39862
+  }
+ },
+ "tr5_sun": {
+  "cpp": {
+   "out": "racecar: true | sigma: false\nbig test, 3001 letters: true | qi spent: 6002",
+   "qi": 6002
+  },
+  "java": {
+   "out": "racecar: true | sigma: false\nbig test, 3001 letters: true | qi spent: 6002",
+   "qi": 6002
+  }
+ },
+ "tr5_temperance": {
+  "cpp": {
+   "out": "racecar: true | sigma: false\nbig test, 3001 letters: true | qi spent: 1500",
+   "qi": 1500
+  },
+  "java": {
+   "out": "racecar: true | sigma: false\nbig test, 3001 letters: true | qi spent: 1500",
+   "qi": 1500
+  }
+ },
+ "tr5_empress": {
+  "cpp": {
+   "out": "racecar: true | sigma: false\nbig test, 3001 letters: true | qi spent: 4501",
+   "qi": 4501
+  },
+  "java": {
+   "out": "racecar: true | sigma: false\nbig test, 3001 letters: true | qi spent: 4501",
+   "qi": 4501
+  }
+ },
+ "tr6_fool": {
+  "cpp": {
+   "out": "index of 42: 4\nbig test, 100000 scrolls: 99999 | qi spent: 100000",
+   "qi": 100000
+  },
+  "java": {
+   "out": "index of 42: 4\nbig test, 100000 scrolls: 99999 | qi spent: 100000",
+   "qi": 100000
+  }
+ },
+ "tr6_world": {
+  "cpp": {
+   "out": "index of 42: 4\nbig test, 100000 scrolls: 99999 | qi spent: 17",
+   "qi": 17
+  },
+  "java": {
+   "out": "index of 42: 4\nbig test, 100000 scrolls: 99999 | qi spent: 17",
+   "qi": 17
+  }
+ },
+ "tr6_judgement": {
+  "cpp": {
+   "out": "index of 42: 4\nbig test, 100000 scrolls: 99999 | qi spent: 100001",
+   "qi": 100001
+  },
+  "java": {
+   "out": "index of 42: 4\nbig test, 100000 scrolls: 99999 | qi spent: 100001",
+   "qi": 100001
+  }
+ },
+ "tr7_emperor": {
+  "cpp": {
+   "out": "({[]}): true | ([)]: false\nbig test, 3000 seals: true | qi spent: 3000",
+   "qi": 3000
+  },
+  "java": {
+   "out": "({[]}): true | ([)]: false\nbig test, 3000 seals: true | qi spent: 3000",
+   "qi": 3000
+  }
+ },
+ "tr7_fool": {
+  "cpp": {
+   "out": "({[]}): true | ([)]: false\nbig test, 3000 seals: true | qi spent: 6748500",
+   "qi": 6748500
+  },
+  "java": {
+   "out": "({[]}): true | ([)]: false\nbig test, 3000 seals: true | qi spent: 6754500",
+   "qi": 6754500
+  }
+ },
+ "tr7_devil": {
+  "cpp": {
+   "out": "({[]}): true | ([)]: true\nbig test, 3000 seals: true | qi spent: 3000",
+   "qi": 3000
+  },
+  "java": {
+   "out": "({[]}): true | ([)]: true\nbig test, 3000 seals: true | qi spent: 3000",
+   "qi": 3000
+  }
+ },
+ "tr8_fool": {
+  "cpp": {
+   "out": "ways to climb 5 stairs: 8\nbig test, 25 stairs: 121393 | qi spent: 242785",
+   "qi": 242785
+  },
+  "java": {
+   "out": "ways to climb 5 stairs: 8\nbig test, 25 stairs: 121393 | qi spent: 242785",
+   "qi": 242785
+  }
+ },
+ "tr8_magician": {
+  "cpp": {
+   "out": "ways to climb 5 stairs: 8\nbig test, 25 stairs: 121393 | qi spent: 49",
+   "qi": 49
+  },
+  "java": {
+   "out": "ways to climb 5 stairs: 8\nbig test, 25 stairs: 121393 | qi spent: 49",
+   "qi": 49
+  }
+ },
+ "tr8_strength": {
+  "cpp": {
+   "out": "ways to climb 5 stairs: 8\nbig test, 25 stairs: 121393 | qi spent: 24",
+   "qi": 24
+  },
+  "java": {
+   "out": "ways to climb 5 stairs: 8\nbig test, 25 stairs: 121393 | qi spent: 24",
+   "qi": 24
+  }
+ },
+ "tr8_moon": {
+  "cpp": {
+   "out": "ways to climb 5 stairs: 8\nbig test, 25 stairs: 121393 | qi spent: 24",
+   "qi": 24
+  },
+  "java": {
+   "out": "ways to climb 5 stairs: 8\nbig test, 25 stairs: 121393 | qi spent: 24",
+   "qi": 24
+  }
+ },
+ "tr9_fool": {
+  "cpp": {
+   "out": "strongest vein: 6\nbig test, 2000 segments: 124 | qi spent: 2001000",
+   "qi": 2001000
+  },
+  "java": {
+   "out": "strongest vein: 6\nbig test, 2000 segments: 124 | qi spent: 2001000",
+   "qi": 2001000
+  }
+ },
+ "tr9_hierophant": {
+  "cpp": {
+   "out": "strongest vein: 6\nbig test, 2000 segments: 124 | qi spent: 4000",
+   "qi": 4000
+  },
+  "java": {
+   "out": "strongest vein: 6\nbig test, 2000 segments: 124 | qi spent: 4000",
+   "qi": 4000
+  }
+ },
+ "tr9_wheel": {
+  "cpp": {
+   "out": "strongest vein: 6\nbig test, 2000 segments: 124 | qi spent: 2000",
+   "qi": 2000
+  },
+  "java": {
+   "out": "strongest vein: 6\nbig test, 2000 segments: 124 | qi spent: 2000",
+   "qi": 2000
+  }
+ },
+ "tr10_fool": {
+  "cpp": {
+   "out": "listen/silent: true | rizz/rizzz: false\nbig test, 3000 letters: true | qi spent: 2253000",
+   "qi": 2253000
+  },
+  "java": {
+   "out": "listen/silent: true | rizz/rizzz: false\nbig test, 3000 letters: true | qi spent: 2253000",
+   "qi": 2253000
+  }
+ },
+ "tr10_chariot": {
+  "cpp": {
+   "out": "listen/silent: true | rizz/rizzz: false\nbig test, 3000 letters: true | qi spent: 60338",
+   "qi": 60338
+  },
+  "java": {
+   "out": "listen/silent: true | rizz/rizzz: false\nbig test, 3000 letters: true | qi spent: 9027",
+   "qi": 9027
+  }
+ },
+ "tr10_magician": {
+  "cpp": {
+   "out": "listen/silent: true | rizz/rizzz: false\nbig test, 3000 letters: true | qi spent: 6000",
+   "qi": 6000
+  },
+  "java": {
+   "out": "listen/silent: true | rizz/rizzz: false\nbig test, 3000 letters: true | qi spent: 6000",
+   "qi": 6000
+  }
+ },
+ "tr10_wheel": {
+  "cpp": {
+   "out": "listen/silent: true | rizz/rizzz: false\nbig test, 3000 letters: true | qi spent: 3026",
+   "qi": 3026
+  },
+  "java": {
+   "out": "listen/silent: true | rizz/rizzz: false\nbig test, 3000 letters: true | qi spent: 3026",
+   "qi": 3026
+  }
+ },
+ "tr11_moon": {
+  "cpp": {
+   "out": "islands in the sky: 3\nbig test, 60x60 sky: 200 | qi spent: 5400",
+   "qi": 5400
+  },
+  "java": {
+   "out": "islands in the sky: 3\nbig test, 60x60 sky: 200 | qi spent: 5400",
+   "qi": 5400
+  }
+ },
+ "tr11_star": {
+  "cpp": {
+   "out": "islands in the sky: 3\nbig test, 60x60 sky: 200 | qi spent: 5400",
+   "qi": 5400
+  },
+  "java": {
+   "out": "islands in the sky: 3\nbig test, 60x60 sky: 200 | qi spent: 5400",
+   "qi": 5400
+  }
+ },
+ "tr11_lovers": {
+  "cpp": {
+   "out": "islands in the sky: 3\nbig test, 60x60 sky: 200 | qi spent: 6400",
+   "qi": 6400
+  },
+  "java": {
+   "out": "islands in the sky: 3\nbig test, 60x60 sky: 200 | qi spent: 6400",
+   "qi": 6400
+  }
+ },
+ "tr12_magician": {
+  "cpp": {
+   "out": "sect leader: Gargey\nbig test, 3000 votes: Gargey | qi spent: 2252",
+   "qi": 2252
+  },
+  "java": {
+   "out": "sect leader: Gargey\nbig test, 3000 votes: Gargey | qi spent: 2252",
+   "qi": 2252
+  }
+ },
+ "tr12_hermit": {
+  "cpp": {
+   "out": "sect leader: Gargey\nbig test, 3000 votes: Gargey | qi spent: 29077",
+   "qi": 29077
+  },
+  "java": {
+   "out": "sect leader: Gargey\nbig test, 3000 votes: Gargey | qi spent: 14230",
+   "qi": 14230
+  }
+ },
+ "tr12_justice": {
+  "cpp": {
+   "out": "sect leader: Gargey\nbig test, 3000 votes: Gargey | qi spent: 3000",
+   "qi": 3000
+  },
+  "java": {
+   "out": "sect leader: Gargey\nbig test, 3000 votes: Gargey | qi spent: 3000",
+   "qi": 3000
+  }
+ },
+ "st1": {
+  "cpp": {
+   "choices": [
+    "slots used: 4\nlast slot: rizz manual\nconsequence: Sir Kadak says \"see me after class\" 💀",
+    "slots used: 4\nlast slot: homework (done)\nconsequence: Sir Kadak is shook. +aura"
+   ]
+  },
+  "java": {
+   "choices": [
+    "slots used: 4\nlast slot: rizz manual\nconsequence: Sir Kadak says \"see me after class\" 💀",
+    "slots used: 4\nlast slot: homework (done)\nconsequence: Sir Kadak is shook. +aura"
+   ]
+  }
+ },
+ "st2": {
+  "cpp": {
+   "choices": [
+    "Bhindi: 350\nGargey: 150\nSir Kadak: 9000\nconsequence: aura climbing. W",
+    "Bhindi: 250\nGargey: -400\nSir Kadak: 9001\nconsequence: you are in the negatives. NPC behaviour"
+   ]
+  },
+  "java": {
+   "choices": [
+    "Gargey: 150\nBhindi: 350\nSir Kadak: 9000\nconsequence: aura climbing. W",
+    "Gargey: -400\nBhindi: 250\nSir Kadak: 9001\nconsequence: you are in the negatives. NPC behaviour"
+   ]
+  }
+ },
+ "st3": {
+  "cpp": {
+   "choices": [
+    "got samosas: Gargey, Momo\nstill waiting: Tofu, Bhindi\nconsequence: samosa secured, but everyone saw you cut 💀",
+    "got samosas: Momo, Tofu\nstill waiting: Bhindi, Gargey\nconsequence: samosas sold out before your turn. respect +1 though"
+   ]
+  },
+  "java": {
+   "choices": [
+    "got samosas: [Gargey, Momo]\nstill waiting: [Tofu, Bhindi]\nconsequence: samosa secured, but everyone saw you cut 💀",
+    "got samosas: [Momo, Tofu]\nstill waiting: [Bhindi, Gargey]\nconsequence: samosas sold out before your turn. respect +1 though"
+   ]
+  }
+ },
+ "st4": {
+  "cpp": {
+   "choices": [
+    "chat before undo: 3 messages\nunsent: u up?\nchat now: 2 messages, last = bro what is the homework\nconsequence: crisis avoided 😮‍💨",
+    "chat before undo: 3 messages\nunsent: gm king\nchat now: 2 messages, last = bro what is the homework\nconsequence: you unsent a W message. bro never saw it"
+   ]
+  },
+  "java": {
+   "choices": [
+    "chat before undo (top first): [u up?, bro what is the homework, gm]\nunsent: u up?\nchat now: [bro what is the homework, gm]\nconsequence: crisis avoided 😮‍💨",
+    "chat before undo (top first): [gm king, bro what is the homework, gm]\nunsent: gm king\nchat now: [bro what is the homework, gm]\nconsequence: you unsent a W message. bro never saw it"
+   ]
+  }
+ },
+ "st5": {
+  "cpp": {
+   "choices": [
+    "Gargey -> Bhindi -> Momo\nconsequence: Tofu joins. squad grows\nGargey -> Tofu -> Bhindi -> Momo",
+    "Gargey -> Bhindi -> Momo\nconsequence: Bhindi got skipped. he will remember this\nGargey -> Momo"
+   ]
+  },
+  "java": {
+   "choices": [
+    "Gargey -> Bhindi -> Momo\nconsequence: Tofu joins. squad grows\nGargey -> Tofu -> Bhindi -> Momo",
+    "Gargey -> Bhindi -> Momo\nconsequence: Bhindi got skipped. he will remember this\nGargey -> Momo"
+   ]
+  }
+ },
+ "st6": {
+  "cpp": {
+   "choices": [
+    "before: Gargey -> Tofu -> Bhindi -> Momo\nafter: Momo -> Bhindi -> Tofu -> Gargey\nconsequence: Momo leads now. Gargey is last. humbling.",
+    "before: Gargey -> Tofu -> Bhindi -> Momo\nafter: Gargey -> Tofu -> Bhindi -> Momo\nconsequence: you rewound the rewind. nothing changed except your drip"
+   ]
+  },
+  "java": {
+   "choices": [
+    "before: Gargey -> Tofu -> Bhindi -> Momo\nafter: Momo -> Bhindi -> Tofu -> Gargey\nconsequence: Momo leads now. Gargey is last. humbling.",
+    "before: Gargey -> Tofu -> Bhindi -> Momo\nafter: Gargey -> Tofu -> Bhindi -> Momo\nconsequence: you rewound the rewind. nothing changed except your drip"
+   ]
+  }
+ },
+ "st7": {
+  "cpp": {
+   "choices": [
+    "new line: are you wifi? i feel a connection\nnew line: is your name google?\nREPEAT: are you wifi? i feel a connection -> cringe, -100 aura\n2 unique lines used",
+    "new line: are you wifi? i feel a connection\nnew line: is your name google?\nnew line: do you like math? cause you add up\n3 unique lines used"
+   ]
+  },
+  "java": {
+   "choices": [
+    "new line: are you wifi? i feel a connection\nnew line: is your name google?\nREPEAT: are you wifi? i feel a connection -> cringe, -100 aura\n2 unique lines used",
+    "new line: are you wifi? i feel a connection\nnew line: is your name google?\nnew line: do you like math? cause you add up\n3 unique lines used"
+   ]
+  }
+ },
+ "st8": {
+  "cpp": {
+   "choices": [
+    "knows the rumor (hops): Bhindi=0 Chotu=1 Gargey=1 Momo=2 Tofu=1 Zara=2\nconsequence: Zara heard it after 2 hops. it's over",
+    "knows the rumor (hops): Momo=0\nconsequence: Momo kept it. rumor contained, W friend"
+   ]
+  },
+  "java": {
+   "choices": [
+    "knows the rumor (hops): {Bhindi=0, Gargey=1, Tofu=1, Chotu=1, Momo=2, Zara=2}\nconsequence: Zara heard it after 2 hops. it's over",
+    "knows the rumor (hops): {Momo=0}\nconsequence: Momo kept it. rumor contained, W friend"
+   ]
+  }
+ },
+ "st9": {
+  "cpp": {
+   "choices": [
+    "day 1: doomscroll reels (due day 0) -> LATE\nday 2: OS lab file (due day 1) -> LATE\nday 3: aptitude mock (due day 2) -> LATE\nday 4: DBMS assignment (due day 3) -> LATE",
+    "phone in the drawer. locked in.\nday 1: OS lab file (due day 1) -> on time\nday 2: aptitude mock (due day 2) -> on time\nday 3: DBMS assignment (due day 3) -> on time"
+   ]
+  },
+  "java": {
+   "choices": [
+    "day 1: doomscroll reels (due day 0) -> LATE\nday 2: OS lab file (due day 1) -> LATE\nday 3: aptitude mock (due day 2) -> LATE\nday 4: DBMS assignment (due day 3) -> LATE",
+    "phone in the drawer. locked in.\nday 1: OS lab file (due day 1) -> on time\nday 2: aptitude mock (due day 2) -> on time\nday 3: DBMS assignment (due day 3) -> on time"
+   ]
+  }
+ },
+ "st10": {
+  "cpp": {
+   "choices": [
+    "rewatched: data structures notes\nforgot: dancing cat\nbrain now: [sad hamster] [data structures notes] [screaming goat]\nfinal exam: PASSED. sigma ending unlocked",
+    "forgot: dancing cat\nforgot: sad hamster\nforgot: data structures notes\nbrain now: [one more reel] [and another reel] [screaming goat]\nfinal exam: the notes got forgotten. cooked"
+   ]
+  },
+  "java": {
+   "choices": [
+    "rewatched: data structures notes\nforgot: dancing cat\nbrain now: [sad hamster, data structures notes, screaming goat]\nfinal exam: PASSED. sigma ending unlocked",
+    "forgot: dancing cat\nforgot: sad hamster\nforgot: data structures notes\nbrain now: [one more reel, and another reel, screaming goat]\nfinal exam: the notes got forgotten. cooked"
+   ]
+  }
+ },
+ "tr1_fool_s2": {
+  "cpp": "(1, 3)",
+  "java": "(1, 3)"
+ },
+ "tr1_magician_s2": {
+  "cpp": "(1, 3)",
+  "java": "(1, 3)"
+ },
+ "tr1_lovers_s2": {
+  "cpp": "true false",
+  "java": "true false"
+ },
+ "tr1_tower_s2": {
+  "cpp": "7 2 11",
+  "java": "7 2 11"
+ },
+ "tr2_fool_s2": {
+  "cpp": "8",
+  "java": "8"
+ },
+ "tr2_hermit_s2": {
+  "cpp": "8",
+  "java": "8"
+ },
+ "tr2_star_s2": {
+  "cpp": "8",
+  "java": "8"
+ },
+ "tr2_wheel_s2": {
+  "cpp": "8",
+  "java": "8"
+ },
+ "tr3_emperor_s2": {
+  "cpp": "rizz is the dao ",
+  "java": "[rizz, is, the, dao]"
+ },
+ "tr3_justice_s2": {
+  "cpp": "rizz is the dao ",
+  "java": "rizz is the dao"
+ },
+ "tr3_hanged_s2": {
+  "cpp": "is the dao",
+  "java": "is the dao"
+ },
+ "tr3_death_s2": {
+  "cpp": "4 3 2 1 ",
+  "java": "[4, 3, 2, 1]"
+ },
+ "tr4_fool_s2": {
+  "cpp": "70",
+  "java": "70"
+ },
+ "tr4_chariot_s2": {
+  "cpp": "70",
+  "java": "70"
+ },
+ "tr4_priestess_s2": {
+  "cpp": "70",
+  "java": "70"
+ },
+ "tr5_sun_s2": {
+  "cpp": "true false",
+  "java": "true false"
+ },
+ "tr5_temperance_s2": {
+  "cpp": "true false",
+  "java": "true false"
+ },
+ "tr5_empress_s2": {
+  "cpp": "true false",
+  "java": "true false"
+ },
+ "tr6_fool_s2": {
+  "cpp": "4 -1",
+  "java": "4 -1"
+ },
+ "tr6_world_s2": {
+  "cpp": "4",
+  "java": "4"
+ },
+ "tr6_judgement_s2": {
+  "cpp": "4 -1",
+  "java": "4 -1"
+ },
+ "tr7_emperor_s2": {
+  "cpp": "true false",
+  "java": "true false"
+ },
+ "tr7_fool_s2": {
+  "cpp": "true false",
+  "java": "true false"
+ },
+ "tr7_devil_s2": {
+  "cpp": "true false",
+  "java": "true false"
+ },
+ "tr8_fool_s2": {
+  "cpp": "8",
+  "java": "8"
+ },
+ "tr8_magician_s2": {
+  "cpp": "1346269",
+  "java": "1346269"
+ },
+ "tr8_strength_s2": {
+  "cpp": "1 1 2 3 5 8 ",
+  "java": "[1, 1, 2, 3, 5, 8]"
+ },
+ "tr8_moon_s2": {
+  "cpp": "8",
+  "java": "8"
+ },
+ "tr9_fool_s2": {
+  "cpp": "6",
+  "java": "6"
+ },
+ "tr9_hierophant_s2": {
+  "cpp": "0 3 2 6 ",
+  "java": "[0, 3, 2, 6]"
+ },
+ "tr9_wheel_s2": {
+  "cpp": "6 -1",
+  "java": "6 -1"
+ },
+ "tr10_fool_s2": {
+  "cpp": "false true",
+  "java": "false true"
+ },
+ "tr10_chariot_s2": {
+  "cpp": "true false",
+  "java": "true false"
+ },
+ "tr10_magician_s2": {
+  "cpp": "112",
+  "java": "{i=1, r=1, z=2}"
+ },
+ "tr10_wheel_s2": {
+  "cpp": "true false",
+  "java": "true false"
+ },
+ "tr11_moon_s2": {
+  "cpp": "000 000 001 ",
+  "java": "000 000 001 "
+ },
+ "tr11_star_s2": {
+  "cpp": "(0, 0) (0, 1) ",
+  "java": "(0, 0) (0, 1) "
+ },
+ "tr11_lovers_s2": {
+  "cpp": "true",
+  "java": "true"
+ },
+ "tr12_magician_s2": {
+  "cpp": "Gargey",
+  "java": "Gargey"
+ },
+ "tr12_hermit_s2": {
+  "cpp": "Gargey",
+  "java": "Gargey"
+ },
+ "tr12_justice_s2": {
+  "cpp": "Gargey",
+  "java": "Gargey"
+ },
+ "st1_s4": {
+  "cpp": "[charger][energy drink][snacks]",
+  "java": "[charger, energy drink, snacks]"
+ },
+ "st1_s5": {
+  "cpp": "rizz manual",
+  "java": "rizz manual"
+ },
+ "st2_s4": {
+  "cpp": "0\nkeys: 2",
+  "java": "0"
+ },
+ "st2_s5": {
+  "cpp": "Bhindi=250 Gargey=50 ",
+  "java": "{Bhindi=250, Gargey=50}"
+ },
+ "st3_s4": {
+  "cpp": "Momo 1",
+  "java": "Momo [Tofu]"
+ },
+ "st3_s5": {
+  "cpp": "Gargey 3",
+  "java": "[Momo, Tofu, Gargey]"
+ },
+ "st4_s4": {
+  "cpp": "u up? | 2",
+  "java": "u up? | 2"
+ },
+ "st4_s5": {
+  "cpp": "true false",
+  "java": "true false"
+ },
+ "st5_s4": {
+  "cpp": "Gargey Tofu Bhindi",
+  "java": "Gargey Tofu Bhindi"
+ },
+ "st5_s5": {
+  "cpp": "3",
+  "java": "3"
+ },
+ "st6_s4": {
+  "cpp": "3 2 1 ",
+  "java": "3 2 1"
+ },
+ "st6_s5": {
+  "cpp": "Momo",
+  "java": "Momo"
+ },
+ "st7_s4": {
+  "cpp": "W",
+  "java": "W"
+ },
+ "st7_s5": {
+  "cpp": "3",
+  "java": "3"
+ },
+ "st8_s4": {
+  "cpp": "Bhindi=1 Gargey=0 Tofu=2 ",
+  "java": "{Gargey=0, Bhindi=1, Tofu=2}"
+ },
+ "st8_s5": {
+  "cpp": "ABC",
+  "java": "[A, B, C]"
+ },
+ "st9_s4": {
+  "cpp": "1 OS lab file",
+  "java": "1 OS lab file"
+ },
+ "st9_s5": {
+  "cpp": "OS lab file; resume; DBMS assignment; ",
+  "java": "OS lab file; resume; DBMS assignment; "
+ },
+ "st10_s4": {
+  "cpp": "hamster goat notes",
+  "java": "[hamster, goat, notes]"
+ },
+ "st10_s5": {
+  "cpp": "hamster notes cat",
+  "java": "[hamster, notes, cat]"
+ },
+ "tr1_l6_s1": {
+  "cpp": "3",
+  "java": "3"
+ },
+ "tr1_l9_s1": {
+  "cpp": "-1 -1 2 | 0",
+  "java": "[-1, -1, 2] 0"
+ },
+ "tr2_l6_s1": {
+  "cpp": "true false",
+  "java": "true false"
+ },
+ "tr2_l9_s1": {
+  "cpp": "4 8 ",
+  "java": "[4, 8]"
+ },
+ "tr3_l6_s1": {
+  "cpp": "rizz is the dao",
+  "java": "rizz is the dao"
+ },
+ "tr3_l9_s1": {
+  "cpp": "5 6 7 1 2 3 4 ",
+  "java": "[5, 6, 7, 1, 2, 3, 4]"
+ },
+ "tr4_l6_s1": {
+  "cpp": "20",
+  "java": "20"
+ },
+ "tr4_l9_s1": {
+  "cpp": "rizz aura ",
+  "java": "[rizz, aura]"
+ },
+ "tr5_l6_s1": {
+  "cpp": "true false",
+  "java": "true false"
+ },
+ "tr5_l9_s1": {
+  "cpp": "racecar",
+  "java": "racecar"
+ },
+ "tr6_l6_s1": {
+  "cpp": "1 2",
+  "java": "1 2"
+ },
+ "tr6_l9_s1": {
+  "cpp": "7 9 46340",
+  "java": "7 9 46340"
+ },
+ "tr7_l6_s1": {
+  "cpp": "2 1",
+  "java": "2 1"
+ },
+ "tr7_l9_s1": {
+  "cpp": "((())) (()()) (())() ()(()) ()()() ",
+  "java": "[((())), (()()), (())(), ()(()), ()()()]"
+ },
+ "tr8_l6_s1": {
+  "cpp": "15 6",
+  "java": "15 6"
+ },
+ "tr8_l9_s1": {
+  "cpp": "4",
+  "java": "4"
+ },
+ "tr9_l6_s1": {
+  "cpp": "6 (3, 6)",
+  "java": "6 (3, 6)"
+ },
+ "tr9_l9_s1": {
+  "cpp": "6 24",
+  "java": "6 24"
+ },
+ "tr10_l6_s1": {
+  "cpp": "listen silent enlist | rizz zirz | ",
+  "java": "[[listen, silent, enlist], [rizz, zirz]]"
+ },
+ "tr10_l9_s1": {
+  "cpp": "0 6 ",
+  "java": "[0, 6]"
+ },
+ "tr11_l6_s1": {
+  "cpp": "4",
+  "java": "4"
+ },
+ "tr11_l9_s1": {
+  "cpp": "4 -1",
+  "java": "4 -1"
+ },
+ "tr12_l6_s1": {
+  "cpp": "a none",
+  "java": "a none"
+ },
+ "tr12_l9_s1": {
+  "cpp": "a b ",
+  "java": "[a, b]"
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "sx1_row": {
+  "out": "sum: 50331645\ntime: 12.4 ms",
+  "ms": 12.4
+ },
+ "sx1_column": {
+  "out": "sum: 50331645\ntime: 153.1 ms",
+  "ms": 153.1
+ },
+ "sx1_tiled": {
+  "out": "sum: 50331645\ntime: 28.2 ms",
+  "ms": 28.2
+ },
+ "sx2_new": {
+  "out": "sum: 499999500000\ntime: 30.2 ms",
+  "ms": 30.2
+ },
+ "sx2_vector": {
+  "out": "sum: 499999500000\ntime: 3.9 ms",
+  "ms": 3.9
+ },
+ "sx2_arena": {
+  "out": "sum: 499999500000\ntime: 10.9 ms",
+  "ms": 10.9
+ },
+ "sx3_aos": {
+  "out": "sum of x: 45000000.0\ntime: 101.0 ms",
+  "ms": 101.0
+ },
+ "sx3_soa": {
+  "out": "sum of x: 45000000.0\ntime: 41.4 ms",
+  "ms": 41.4
+ },
+ "sx3_hotcold": {
+  "out": "sum of x: 45000000.0\ntime: 42.2 ms",
+  "ms": 42.2
+ },
+ "sx4_loop": {
+  "out": "set bits in 1..10000000: 114434632\ntime: 127.9 ms",
+  "ms": 127.9
+ },
+ "sx4_kernighan": {
+  "out": "set bits in 1..10000000: 114434632\ntime: 55.3 ms",
+  "ms": 55.3
+ },
+ "sx4_table": {
+  "out": "set bits in 1..10000000: 114434632\ntime: 11.4 ms",
+  "ms": 11.4
+ },
+ "sx4_builtin": {
+  "out": "set bits in 1..10000000: 114434632\ntime: 14.3 ms",
+  "ms": 14.3
+ },
+ "sx5_shift": {
+  "out": "checksum: 19999900000\ntime: 10.0 ms",
+  "ms": 10.0
+ },
+ "sx5_deque": {
+  "out": "checksum: 19999900000\ntime: 0.3 ms",
+  "ms": 0.3
+ },
+ "sx5_ring": {
+  "out": "checksum: 19999900000\ntime: 0.2 ms",
+  "ms": 0.2
+ },
+ "sx6_lone": {
+  "out": "sum 1..N: 8000002000000\ntime: 0.0 ms",
+  "ms": 0.0
+ },
+ "sx6_mutex": {
+  "out": "sum 1..N: 8000002000000\ntime: 331.9 ms",
+  "ms": 331.9
+ },
+ "sx6_atomic": {
+  "out": "sum 1..N: 8000002000000\ntime: 67.7 ms",
+  "ms": 67.7
+ },
+ "sx6_local": {
+  "out": "sum 1..N: 8000002000000\ntime: 1.0 ms",
+  "ms": 1.0
+ },
+ "sx6_devil": {
+  "out": "sum 1..N: 6026982024024\ntime: 6.5 ms",
+  "ms": 6.5
+ },
+ "sx1_row_s2": "6 2",
+ "sx1_column_s2": "1 2 3 4 5 6 7 8 9 ",
+ "sx1_tiled_s2": "01|23|4|",
+ "sx1_l4_s1": "19 22 43 50",
+ "sx2_new_s2": "freed 3",
+ "sx2_vector_s2": "no reallocations",
+ "sx2_arena_s2": "16 24",
+ "sx2_l4_s1": "slot reused",
+ "sx3_aos_s2": "1.0 3.0",
+ "sx3_soa_s2": "1.0 3.0",
+ "sx3_hotcold_s2": "16 3.0",
+ "sx3_l4_s1": "16",
+ "sx4_loop_s2": "3",
+ "sx4_kernighan_s2": "3",
+ "sx4_table_s2": "3 1 4",
+ "sx4_builtin_s2": "8",
+ "sx4_l4_s1": "2",
+ "sx5_shift_s2": "6 2",
+ "sx5_deque_s2": "2",
+ "sx5_ring_s2": "1",
+ "sx5_l4_s1": "3 3 0 ",
+ "sx6_lone_s2": "8000002000000",
+ "sx6_mutex_s2": "12",
+ "sx6_atomic_s2": "12",
+ "sx6_local_s2": "30",
+ "sx6_devil_s2": "400000",
+ "sx6_l4_s1": "64 64"
+}

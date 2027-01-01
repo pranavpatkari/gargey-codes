@@ -1,0 +1,1057 @@
+{
+"o1": {
+"out": "50   5050   00050",
+"truths": [
+true,
+true,
+true,
+false,
+false,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"o2": {
+"out": "3030",
+"truths": [
+false,
+true,
+false,
+true,
+false
+],
+"warn": [],
+"cerr": ""
+},
+"o3": {
+"out": "6779",
+"truths": [
+true,
+false,
+true,
+true,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"o4": {
+"out": "102",
+"truths": [
+true,
+false,
+true,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"o5": {
+"out": "65-35",
+"truths": [
+true,
+false,
+true,
+false
+],
+"warn": [],
+"cerr": ""
+},
+"o6": {
+"out": "102\n10",
+"truths": [
+true,
+true,
+true,
+false,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"c1": {
+"out": "A",
+"truths": [
+false,
+true,
+false
+],
+"warn": [],
+"cerr": ""
+},
+"c2": {
+"out": "B",
+"truths": [
+false,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"c3": {
+"out": "B",
+"truths": [
+false,
+true,
+true,
+false
+],
+"warn": [],
+"cerr": ""
+},
+"c4": {
+"out": "A",
+"truths": [
+false,
+true,
+false
+],
+"warn": [],
+"cerr": ""
+},
+"c5": {
+"out": "AB",
+"truths": [
+true,
+true,
+true,
+false
+],
+"warn": [
+"misleading-indentation"
+],
+"cerr": ""
+},
+"c6": {
+"out": "⛔ compile error",
+"truths": [
+false,
+true,
+false,
+true
+],
+"warn": [],
+"cerr": "expected expression before ‘else’"
+},
+"c7": {
+"out": "",
+"truths": [
+false,
+true,
+true,
+false
+],
+"warn": [],
+"cerr": ""
+},
+"c8": {
+"out": "7",
+"truths": [
+true,
+false,
+true,
+false
+],
+"warn": [
+"parentheses"
+],
+"cerr": ""
+},
+"c9": {
+"out": "B0",
+"truths": [
+true,
+false,
+true
+],
+"warn": [
+"parentheses"
+],
+"cerr": ""
+},
+"c10": {
+"out": "AB",
+"truths": [
+true,
+true,
+false
+],
+"warn": [
+"misleading-indentation"
+],
+"cerr": ""
+},
+"c11": {
+"out": "C",
+"truths": [
+false,
+true,
+false
+],
+"warn": [
+"dangling-else"
+],
+"cerr": ""
+},
+"c12": {
+"out": "B",
+"truths": [
+false,
+true,
+false
+],
+"warn": [],
+"cerr": ""
+},
+"c13": {
+"out": "ABC",
+"truths": [
+true,
+true,
+false
+],
+"warn": [],
+"cerr": ""
+},
+"c14": {
+"out": "124",
+"truths": [
+false,
+true,
+true,
+false
+],
+"warn": [],
+"cerr": ""
+},
+"c15": {
+"out": "1 0",
+"truths": [
+true,
+false,
+true,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"c16": {
+"out": "Y5",
+"truths": [
+true,
+false,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"c17": {
+"out": "not equal",
+"truths": [
+true,
+true,
+true,
+false
+],
+"warn": [],
+"cerr": ""
+},
+"c18": {
+"out": "diff",
+"truths": [
+false,
+true,
+false
+],
+"warn": [
+"parentheses"
+],
+"cerr": ""
+},
+"c19": {
+"out": "BD",
+"truths": [
+false,
+true,
+true,
+false
+],
+"warn": [],
+"cerr": ""
+},
+"o7": {
+"out": "3.14|   3.142|3.1     |3.141590e+00",
+"truths": [
+true,
+false,
+true,
+true,
+false
+],
+"warn": [],
+"cerr": ""
+},
+"o8": {
+"out": "ff FF 10 0xff A 65",
+"truths": [
+true,
+false,
+true,
+true,
+false
+],
+"warn": [],
+"cerr": ""
+},
+"o9": {
+"out": "   he|hi    |wor|%",
+"truths": [
+false,
+true,
+true,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"o10": {
+"out": "   7|7   |+5| 5",
+"truths": [
+true,
+true,
+true,
+true,
+false
+],
+"warn": [],
+"cerr": ""
+},
+"o11": {
+"out": "Hello\n6",
+"truths": [
+true,
+false,
+true,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"o12": {
+"out": "12345|12345|12345|    042",
+"truths": [
+true,
+false,
+true,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"o13": {
+"out": "7 15 17",
+"truths": [
+true,
+false,
+true,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"o14": {
+"out": "1 2 3 | 4",
+"truths": [
+true,
+false,
+false,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"o15": {
+"out": "4321 end 0",
+"truths": [
+true,
+false,
+true,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"o16": {
+"out": "15 30 27 6 2",
+"truths": [
+true,
+false,
+true,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"o17": {
+"out": "5 10 10",
+"truths": [
+true,
+false,
+true,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"o18": {
+"out": "013",
+"truths": [
+false,
+true,
+true,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"o19": {
+"out": "3 -3 3.5 1 -1",
+"truths": [
+false,
+true,
+true,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"o20": {
+"out": "2.00 2.50 2.00",
+"truths": [
+true,
+true,
+false
+],
+"warn": [],
+"cerr": ""
+},
+"o21": {
+"out": "C 67 a 9",
+"truths": [
+true,
+false,
+true,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"o22": {
+"out": "13 20",
+"truths": [
+true,
+false,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"o23": {
+"out": "1 0 0 1 0",
+"truths": [
+true,
+true,
+false
+],
+"warn": [
+"parentheses"
+],
+"cerr": ""
+},
+"o24": {
+"out": "5 Y6",
+"truths": [
+true,
+false,
+false,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"o25": {
+"out": "mid 22",
+"truths": [
+true,
+false,
+true,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"o26": {
+"out": "4294967295 no",
+"truths": [
+false,
+true,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"o27": {
+"out": "1 7 6 -6 16 5",
+"truths": [
+false,
+true,
+true,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"o28": {
+"out": "1 4 0",
+"truths": [
+true,
+false,
+true,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"o29": {
+"out": "3 4",
+"truths": [
+true,
+true,
+false,
+true
+],
+"warn": [
+"unused-value"
+],
+"cerr": ""
+},
+"o30": {
+"out": "abc31",
+"truths": [
+true,
+false,
+true,
+true,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"o31": {
+"out": "5 [\n] [Z]",
+"truths": [
+true,
+false,
+true,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"o32": {
+"out": "123 45",
+"truths": [
+true,
+false,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"o33": {
+"out": "two three ",
+"truths": [
+false,
+true,
+true,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"o34": {
+"out": "1\n12\n123\n",
+"truths": [
+true,
+false,
+true,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"o35": {
+"out": "11 21 31 ",
+"truths": [
+true,
+false,
+true,
+false
+],
+"warn": [],
+"cerr": ""
+},
+"o36": {
+"out": "4321 10",
+"truths": [
+false,
+true,
+true,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"o37": {
+"out": "5 100",
+"truths": [
+true,
+true,
+false
+],
+"warn": [],
+"cerr": ""
+},
+"o38": {
+"out": "10 20 21 40",
+"truths": [
+true,
+true,
+true,
+false
+],
+"warn": [],
+"cerr": ""
+},
+"o39": {
+"out": "6 5 8",
+"truths": [
+false,
+true,
+true,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"o40": {
+"out": "9 11 25",
+"truths": [
+false,
+true,
+true,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"o41": {
+"out": "20 5 2 0",
+"truths": [
+false,
+true,
+true,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"o42": {
+"out": "HBUF TE",
+"truths": [
+false,
+true,
+true,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"o43": {
+"out": "4 6 1",
+"truths": [
+false,
+true,
+true,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"o44": {
+"out": "20 20 20",
+"truths": [
+true,
+true,
+false
+],
+"warn": [],
+"cerr": ""
+},
+"g1": {
+"out": "32",
+"truths": [
+false,
+true,
+false,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"g2": {
+"out": "3 7",
+"truths": [
+true,
+false,
+true,
+false
+],
+"warn": [],
+"cerr": ""
+},
+"g3": {
+"out": "CSIT2026",
+"truths": [
+true,
+true,
+true,
+false
+],
+"warn": [],
+"cerr": ""
+},
+"g4": {
+"out": "5 15",
+"truths": [
+true,
+false,
+true,
+false
+],
+"warn": [],
+"cerr": ""
+},
+"g5": {
+"out": "GATE20268",
+"truths": [
+true,
+false,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"g6": {
+"out": "6 8 2 3",
+"truths": [
+false,
+true,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"g7": {
+"out": "9 7 16",
+"truths": [
+true,
+true,
+false
+],
+"warn": [],
+"cerr": ""
+},
+"g8": {
+"out": "4 1 15",
+"truths": [
+true,
+true,
+true,
+false
+],
+"warn": [],
+"cerr": ""
+},
+"g9": {
+"out": "4 44",
+"truths": [
+false,
+true,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"g10": {
+"out": "4 4 0",
+"truths": [
+true,
+true,
+true,
+false
+],
+"warn": [],
+"cerr": ""
+},
+"g11": {
+"out": "13 36",
+"truths": [
+false,
+true,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"g12": {
+"out": "34 D1 ",
+"truths": [
+true,
+false,
+true,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"g13": {
+"out": "321123",
+"truths": [
+true,
+true,
+false,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"g14": {
+"out": "6 6",
+"truths": [
+true,
+true,
+false
+],
+"warn": [],
+"cerr": ""
+},
+"g15": {
+"out": "CODE DE Q",
+"truths": [
+true,
+true,
+false
+],
+"warn": [],
+"cerr": ""
+},
+"g16": {
+"out": "6 14",
+"truths": [
+true,
+false,
+true,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"g17": {
+"out": "35 8",
+"truths": [
+true,
+false,
+true,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"g18": {
+"out": "1 9",
+"truths": [
+true,
+false,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"g19": {
+"out": "10 2 ",
+"truths": [
+false,
+true,
+false
+],
+"warn": [
+"sizeof-array-argument"
+],
+"cerr": ""
+},
+"g20": {
+"out": "1 2",
+"truths": [
+false,
+true,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"o45": {
+"out": "23454 23455",
+"truths": [
+true,
+true,
+false,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"o46": {
+"out": "A",
+"truths": [
+false,
+true,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"o47": {
+"out": "A",
+"truths": [
+false,
+true,
+false
+],
+"warn": [
+"uninitialized"
+],
+"cerr": ""
+},
+"o48": {
+"out": "297",
+"truths": [
+false,
+true,
+true,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"o49": {
+"out": "RSPune61",
+"truths": [
+true,
+true,
+true,
+false
+],
+"warn": [],
+"cerr": ""
+},
+"o50": {
+"out": "5",
+"truths": [
+false,
+true,
+false
+],
+"warn": [
+"format-extra-args",
+"sequence-point"
+],
+"cerr": ""
+},
+"o51": {
+"out": "12345",
+"truths": [
+false,
+true,
+true,
+false
+],
+"warn": [],
+"cerr": ""
+},
+"o52": {
+"out": "00112439416",
+"truths": [
+true,
+true,
+true,
+false
+],
+"warn": [],
+"cerr": ""
+},
+"o53": {
+"out": "02468",
+"truths": [
+true,
+false,
+true,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"o54": {
+"out": "♾ RSRSRSRS",
+"truths": [
+true,
+false,
+true
+],
+"warn": [],
+"cerr": ""
+},
+"o55": {
+"out": "",
+"truths": [
+true,
+true,
+false
+],
+"warn": [],
+"cerr": ""
+},
+"o56": {
+"out": "",
+"truths": [
+true,
+true,
+false
+],
+"warn": [
+"unused-value"
+],
+"cerr": ""
+},
+"o57": {
+"out": "♾ 11335577991111",
+"truths": [
+true,
+true,
+false
+],
+"warn": [],
+"cerr": ""
+}
+}

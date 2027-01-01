@@ -1,0 +1,239 @@
+{
+ "hdr": {
+  "kind": "ce",
+  "line": 1,
+  "msg": "'include' does not name a type",
+  "src": "include <bits/stdc++.h>"
+ },
+ "ns": {
+  "kind": "ce",
+  "line": 2,
+  "msg": "expected ';' before 'int'",
+  "src": "using namespace std"
+ },
+ "main": {
+  "kind": "ce",
+  "line": 4,
+  "msg": "'::main' must return 'int'",
+  "src": "void main() {"
+ },
+ "cout": {
+  "kind": "ce",
+  "line": 5,
+  "msg": "no match for 'operator>>' (operand types are 'std::ostream' {aka 'std::basic_ostream<char>'} and 'const char [10]')",
+  "src": "cout >> \"Hello NQT\";"
+ },
+ "semi": {
+  "kind": "ce",
+  "line": 6,
+  "msg": "expected ';' before 'return'",
+  "src": "cout << a << \" \" << b << \"\\n\""
+ },
+ "cin": {
+  "kind": "ce",
+  "line": 6,
+  "msg": "no match for 'operator<<' (operand types are 'std::istream' {aka 'std::basic_istream<char>'} and 'int')",
+  "src": "cin << n;"
+ },
+ "cin2": {
+  "kind": "wa",
+  "input": "3 4",
+  "got": "3",
+  "want": "7"
+ },
+ "ll": {
+  "kind": "wa",
+  "input": "1000000 1000000",
+  "got": "-727379968",
+  "want": "1000000000000"
+ },
+ "str": {
+  "kind": "ce",
+  "line": 5,
+  "msg": "'String' was not declared in this scope",
+  "src": "String s;"
+ },
+ "gl": {
+  "kind": "wa",
+  "input": "hello world nqt",
+  "got": "hello",
+  "want": "hello world nqt"
+ },
+ "ign": {
+  "kind": "wa",
+  "input": "3\ntwo words",
+  "got": "3:",
+  "want": "3:two words"
+ },
+ "ifeq": {
+  "kind": "ce",
+  "line": 7,
+  "msg": "lvalue required as left operand of assignment",
+  "src": "if (n % 2 = 0)"
+ },
+ "for": {
+  "kind": "ce",
+  "line": 7,
+  "msg": "expected ';' before '<=' token",
+  "src": "for (int i = 1, i <= n, i++)"
+ },
+ "range": {
+  "kind": "wa",
+  "input": "50",
+  "got": "in",
+  "want": "out"
+ },
+ "while": {
+  "kind": "tle"
+ },
+ "sw": {
+  "kind": "wa",
+  "input": "2",
+  "got": "TwoThree",
+  "want": "Two"
+ },
+ "nest": {
+  "kind": "wa",
+  "input": "3",
+  "got": "***\n***\n***",
+  "want": "*\n**\n***"
+ },
+ "vec": {
+  "kind": "ce",
+  "line": 8,
+  "msg": "no match for 'operator>>' (operand types are 'std::istream' {aka 'std::basic_istream<char>'} and 'std::vector<int>')",
+  "src": "for (int i = 0; i < n; i++) cin >> a[i];"
+ },
+ "readv": {
+  "kind": "ce",
+  "line": 8,
+  "msg": "no match for 'operator>>' (operand types are 'std::istream' {aka 'std::basic_istream<char>'} and 'std::vector<int>')",
+  "src": "for (int i = 0; i < n; i++) cin >> a;"
+ },
+ "pb": {
+  "kind": "ce",
+  "line": 8,
+  "msg": "'class std::vector<int>' has no member named 'append'",
+  "src": "v.append(x);"
+ },
+ "rfor": {
+  "kind": "ce",
+  "line": 7,
+  "msg": "expected ';' before 'in'",
+  "src": "for (int x in v) sum += x;"
+ },
+ "maxe": {
+  "kind": "ce",
+  "line": 6,
+  "msg": "cannot convert '__gnu_cxx::__normal_iterator<int*, std::vector<int> >' to 'int' in initialization",
+  "src": "int mx = max_element(a.begin(), a.end());"
+ },
+ "grid": {
+  "kind": "ce",
+  "line": 7,
+  "msg": "no matching function for call to 'std::vector<std::vector<int> >::vector(int&, int&)'",
+  "src": "vector<vector<int>> g(n, m);"
+ },
+ "vow": {
+  "kind": "wa",
+  "input": "education",
+  "got": "9",
+  "want": "5"
+ },
+ "quote": {
+  "kind": "ce",
+  "line": 9,
+  "msg": "ISO C++ forbids comparison between pointer and integer [-fpermissive]",
+  "src": "if (s[i] == \"x\")"
+ },
+ "dig": {
+  "kind": "wa",
+  "input": "123",
+  "got": "150",
+  "want": "6"
+ },
+ "rev": {
+  "kind": "ce",
+  "line": 8,
+  "msg": "'std::string' {aka 'class std::__cxx11::basic_string<char>'} has no member named 'reverse'; did you mean 'reserve'?",
+  "src": "t.reverse();"
+ },
+ "sub": {
+  "kind": "ce",
+  "line": 7,
+  "msg": "conversion from '__gnu_cxx::__alloc_traits<std::allocator<char>, char>::value_type' {aka 'char'} to non-scalar type 'std::string' {aka 'std::__cxx11::basic_string<char>'} requested",
+  "src": "string t = s[1, 3];"
+ },
+ "stoi": {
+  "kind": "ce",
+  "line": 7,
+  "msg": "cannot convert 'std::string' {aka 'std::__cxx11::basic_string<char>'} to 'int' in initialization",
+  "src": "int n = s;"
+ },
+ "sort": {
+  "kind": "ce",
+  "line": 6,
+  "msg": "no matching function for call to 'sort(std::vector<int>&)'",
+  "src": "sort(a);"
+ },
+ "sortd": {
+  "kind": "ce",
+  "line": 6,
+  "msg": "expected primary-expression before ')' token",
+  "src": "sort(a.begin(), a.end(), greater<int>);"
+ },
+ "map": {
+  "kind": "ce",
+  "line": 6,
+  "msg": "wrong number of template arguments (1, should be at least 2)",
+  "src": "map<int> freq;"
+ },
+ "mapit": {
+  "kind": "ce",
+  "line": 7,
+  "msg": "base operand of '->' has non-pointer type 'std::pair<const char, int>'",
+  "src": "cout << p->first << \" \" << p->second << \"\\n\";"
+ },
+ "fn": {
+  "kind": "ce",
+  "line": 4,
+  "msg": "'b' has not been declared",
+  "src": "int add(int a, b) {"
+ },
+ "ref": {
+  "kind": "wa",
+  "input": "",
+  "got": "1 2",
+  "want": "2 1"
+ },
+ "avg": {
+  "kind": "wa",
+  "input": "3 4",
+  "got": "3",
+  "want": "3.5"
+ },
+ "prec": {
+  "kind": "wa",
+  "input": "3.14159",
+  "got": "3.1",
+  "want": "3.14"
+ },
+ "mod": {
+  "kind": "wa",
+  "input": "1000000008",
+  "got": "20",
+  "want": "1"
+ },
+ "ovf": {
+  "kind": "wa",
+  "input": "100000",
+  "got": "1410065408",
+  "want": "10000000000"
+ },
+ "tc": {
+  "kind": "wa",
+  "input": "3\n1 2\n3 4\n5 6",
+  "got": "3",
+  "want": "3\n7\n11"
+ }
+}

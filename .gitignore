@@ -1,0 +1,4 @@
+android/codes-key.pem
+android/assets/
+__pycache__/
+*.db

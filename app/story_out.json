@@ -1,0 +1,82 @@
+{
+ "st1": {
+  "choices": [
+   "slots used: 4\nlast slot: rizz manual\nconsequence: Sir Kadak says \"see me after class\" 💀",
+   "slots used: 4\nlast slot: homework (done)\nconsequence: Sir Kadak is shook. +aura"
+  ]
+ },
+ "st1_s4": "['charger', 'energy drink', 'snacks']",
+ "st1_s5": "rizz manual",
+ "st2": {
+  "choices": [
+   "Gargey: 150\nBhindi: 350\nSir Kadak: 9000\nconsequence: aura climbing. W",
+   "Gargey: -400\nBhindi: 250\nSir Kadak: 9001\nconsequence: you are in the negatives. NPC behaviour"
+  ]
+ },
+ "st2_s4": "0",
+ "st2_s5": "{'Bhindi': 250, 'Gargey': 50}",
+ "st3": {
+  "choices": [
+   "got samosas: ['Gargey', 'Momo']\nstill waiting: ['Tofu', 'Bhindi']\nconsequence: samosa secured, but everyone saw you cut 💀",
+   "got samosas: ['Momo', 'Tofu']\nstill waiting: ['Bhindi', 'Gargey']\nconsequence: samosas sold out before your turn. respect +1 though"
+  ]
+ },
+ "st3_s4": "Momo ['Tofu']",
+ "st3_s5": "['Momo', 'Tofu', 'Gargey']",
+ "st4": {
+  "choices": [
+   "chat before undo: ['gm', 'bro what is the homework', 'u up?']\nunsent: u up?\nchat now: ['gm', 'bro what is the homework']\nconsequence: crisis avoided 😮‍💨",
+   "chat before undo: ['gm', 'bro what is the homework', 'gm king']\nunsent: gm king\nchat now: ['gm', 'bro what is the homework']\nconsequence: you unsent a W message. bro never saw it"
+  ]
+ },
+ "st4_s4": "u up? ['gm', 'bro what is the homework']",
+ "st4_s5": "True False",
+ "st5": {
+  "choices": [
+   "Gargey -> Bhindi -> Momo\nconsequence: Tofu joins. squad grows\nGargey -> Tofu -> Bhindi -> Momo",
+   "Gargey -> Bhindi -> Momo\nconsequence: Bhindi got skipped. he will remember this\nGargey -> Momo"
+  ]
+ },
+ "st5_s4": "Gargey Tofu Bhindi",
+ "st5_s5": "3",
+ "st6": {
+  "choices": [
+   "before: Gargey -> Tofu -> Bhindi -> Momo\nafter: Momo -> Bhindi -> Tofu -> Gargey\nconsequence: Momo leads now. Gargey is last. humbling.",
+   "before: Gargey -> Tofu -> Bhindi -> Momo\nafter: Gargey -> Tofu -> Bhindi -> Momo\nconsequence: you rewound the rewind. nothing changed except your drip"
+  ]
+ },
+ "st6_s4": "[3, 2, 1]",
+ "st6_s5": "Momo",
+ "st7": {
+  "choices": [
+   "new line: are you wifi? i feel a connection\nnew line: is your name google?\nREPEAT: are you wifi? i feel a connection -> cringe, -100 aura\n2 unique lines used",
+   "new line: are you wifi? i feel a connection\nnew line: is your name google?\nnew line: do you like math? cause you add up\n3 unique lines used"
+  ]
+ },
+ "st7_s4": "W",
+ "st7_s5": "3",
+ "st8": {
+  "choices": [
+   "knows the rumor (hops): {'Bhindi': 0, 'Gargey': 1, 'Tofu': 1, 'Chotu': 1, 'Momo': 2, 'Zara': 2}\nconsequence: Zara heard it after 2 hops. it's over",
+   "knows the rumor (hops): {'Momo': 0}\nconsequence: Momo kept it. rumor contained, W friend"
+  ]
+ },
+ "st8_s4": "{'Gargey': 0, 'Bhindi': 1, 'Tofu': 2}",
+ "st8_s5": "['A', 'B', 'C']",
+ "st9": {
+  "choices": [
+   "day 1: doomscroll reels (due day 0) -> LATE\nday 2: OS lab file (due day 1) -> LATE\nday 3: aptitude mock (due day 2) -> LATE\nday 4: DBMS assignment (due day 3) -> LATE",
+   "phone in the drawer. locked in.\nday 1: OS lab file (due day 1) -> on time\nday 2: aptitude mock (due day 2) -> on time\nday 3: DBMS assignment (due day 3) -> on time"
+  ]
+ },
+ "st9_s4": "1 OS lab file",
+ "st9_s5": "['OS lab file', 'resume', 'DBMS assignment']",
+ "st10": {
+  "choices": [
+   "rewatched: data structures notes\nforgot: dancing cat\nbrain now: ['sad hamster', 'data structures notes', 'screaming goat']\nfinal exam: PASSED. sigma ending unlocked",
+   "forgot: dancing cat\nforgot: sad hamster\nforgot: data structures notes\nbrain now: ['one more reel', 'and another reel', 'screaming goat']\nfinal exam: the notes got forgotten. cooked"
+  ]
+ },
+ "st10_s4": "['hamster', 'goat', 'notes']",
+ "st10_s5": "['hamster', 'notes', 'cat']"
+}

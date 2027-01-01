@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>My Gargey Codes</title>
+<style>
+body{margin:0;font:16px/1.45 system-ui,sans-serif;background:#16120d;color:#f3ead8;padding:16px}
+h1{color:#ffc84a;margin:6px 0 10px}button{display:block;width:100%;font:inherit;text-align:left;padding:12px 14px;margin:6px 0;border-radius:12px;border:1.5px solid #5a4a26;background:#241e15;color:inherit;cursor:pointer}
+button.on{outline:3px solid #ffc84a}.bar{height:8px;background:#333;border-radius:4px;margin:6px 0 10px}.bar i{display:block;height:100%;background:#ffc84a;border-radius:4px}
+.msg{padding:10px 12px;border-radius:10px;background:#20301c;margin:8px 0}.bad{background:#3a1d1d}input{width:100%;box-sizing:border-box;font:15px ui-monospace,monospace;padding:10px;border-radius:10px;border:1.5px solid #5a4a26;background:#0f0c09;color:inherit}
+.title{text-align:center;margin-top:18vh}.title h1{font-size:46px;letter-spacing:2px}.title button{text-align:center;font-weight:800;font-size:20px;background:#ffc84a;color:#2a1c00}
+</style></head><body><div id="app"></div>
+<script>
+/*USER*/
+// ---- everything below only CALLS the functions you wrote above ----
+const LESSONS=[
+ {t:'Variables',idea:'A variable is a named box.',rules:['const never changes','let can change','use clear names'],ex:[1],kind:'mcq',q:'Which keyword makes a value that cannot be reassigned?',o:['const','var','let'],a:[0]},
+ {t:'Arrays',idea:'An array is a numbered list.',rules:['indexes start at 0','.length counts items','push adds at the end'],ex:[1],kind:'msq',q:'Pick ALL true statements about [4, 5, 6]:',o:['its length is 3','index 0 holds 4','index 3 holds 6'],a:[0,1]},
+ {t:'Printing',idea:'console.log prints a value.',rules:['call it with brackets','end statements with ;','strings need quotes'],ex:[1],kind:'type',q:'Type the line that prints x:',checks:[{re:'^console\\.log\\(',msg:'Start with console.log('},{re:'\\(x\\)',msg:'Put x inside the brackets'},{re:';$',msg:'End with ;'}]}];
+const problems=lessonErrors(Object.fromEntries(LESSONS.map((L,i)=>['l'+i,L])));
+const KEY='my-gargey-codes';let raw=null;try{raw=localStorage.getItem(KEY)}catch(e){}
+let S=loadState(raw,{xp:0,level:1,streak:0,last:'',done:{},mist:{}});
+const store={setItem:(k,v)=>localStorage.setItem(k,v)};const save=()=>safeSave(store,KEY,S);
+const now=new Date(),yd=new Date(Date.now()-864e5),dayNum=Math.floor(Date.now()/864e5);
+S=touchDay(S,dayKey(now.getFullYear(),now.getMonth()+1,now.getDate()),dayKey(yd.getFullYear(),yd.getMonth()+1,yd.getDate()));save();
+let route='title',msg='',pos={c:0,i:{}};
+const screens={
+ title:()=>`<div class="title"><h1>MY GARGEY</h1><p>🔥 ${S.streak} day streak · ⭐ ${S.xp} XP · level ${S.level} · ${pad2(now.getHours())}:${pad2(now.getMinutes())}</p><button data-go="home">▶ START</button></div>`,
+ home:()=>{const ids=LESSONS.map((_,i)=>'l'+i),k=countDone(ids,S.done),due=dueKeys(S.mist,dayNum);
+  return `<h1>Home</h1>${problems.length?`<div class="msg bad">Content problems: ${esc(problems.join('; '))}</div>`:''}${msg?`<div class="msg${msg.startsWith('❌')?' bad':''}">${esc(msg)}</div>`:''}<div>${esc(progress(k,ids.length))} · level ${S.level}</div><div class="bar"><i style="width:${ids.length?Math.round(k*100/ids.length):0}%"></i></div>
+  ${LESSONS.map((L,i)=>`<button data-go="lesson:${i}">${S.done['l'+i]?'✅':'📘'} ${esc(L.t)}</button>`).join('')}<button data-go="mist">🔁 Mistakes due today: ${due.length}</button><p style="opacity:.6;font-size:13px">↑ ↓ and Enter work too · Esc goes back</p>`},
+ lesson:a=>{const L=LESSONS[+a];if(!L)return screens.home();const back=backTarget('home','lesson',null);
+  let body;if(L.kind==='type')body=`<input id="ty" placeholder="type here" autocomplete="off"><button data-type="${a}">Check</button>`;
+  else{const ord=shuffleWith(L.o.map((_,i)=>i),L.o.map(()=>Math.random()));body=ord.map(i=>`<button data-pick="${a}:${i}">${L.kind==='msq'?'☐ ':''}${esc(L.o[i])}</button>`).join('')+(L.kind==='msq'?`<button data-msq="${a}">Check my picks</button>`:'')}
+  return `<h1>${esc(L.t)}</h1><p>${esc(L.idea)}</p><ul>${listHTML(L.rules)}</ul><p><b>${esc(L.q)}</b></p>${body}<button data-go="${back}">← Back</button>`},
+ mist:()=>{const due=dueKeys(S.mist,dayNum);return `<h1>Mistakes</h1>${due.length?`<ul>${listHTML(due.map(k=>LESSONS[+k.slice(1)].t))}</ul>`:'<p>Nothing due today.</p>'}<button data-go="home">← Back</button>`}};
+function show(r){route=r;document.getElementById('app').innerHTML=render(screens,r);pos={c:0,i:{}};}
+function answer(l,ok){const k='l'+l;if(ok){S=addXP(S,10);S.done[k]=1;if(S.mist[k])S.mist[k]=grade(S.mist[k],true,dayNum);msg='✅ Correct! +10 XP'}
+ else{S.mist[k]=grade(S.mist[k]||{box:0,due:dayNum,done:false},false,dayNum);msg='❌ Not quite: it is in your Mistakes for tomorrow.'}save();show('home')}
+let picks=[];
+document.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;
+ if(t.dataset.go){msg='';picks=[];return show(t.dataset.go)}
+ if(t.dataset.pick){const [l,i]=t.dataset.pick.split(':').map(Number),L=LESSONS[l];if(L.kind==='msq'){picks=picks.includes(i)?picks.filter(x=>x!==i):[...picks,i];t.textContent=(picks.includes(i)?'☑ ':'☐ ')+L.o[i];return}return answer(l,msqRight([i],L.a))}
+ if(t.dataset.msq){const l=+t.dataset.msq;const ok=msqRight(picks,LESSONS[l].a);picks=[];return answer(l,ok)}
+ if(t.dataset.type){const l=+t.dataset.type,L=LESSONS[l],v=gymc(document.getElementById('ty').value),m=missing(L.checks,v);if(m.length){msg='❌ '+m[0];return answer(l,false)}return answer(l,true)}});
+document.addEventListener('keydown',e=>{if(e.target.tagName==='INPUT')return;const btns=[...document.querySelectorAll('#app button')];
+ const view=pickScreen(Object.keys(screens),parseRoute(route)[0]);
+ if(e.key==='Escape'){const a=backAction(view==='title'?'home':view,view==='title',false,view==='home'?null:'home');if(a==='title'||(a==='home'&&view==='home'))show('title');else if(a!=='exit')show(a);return}
+ if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();pos=xmbMove(pos,e.key,[{id:'s',n:btns.length}]);btns.forEach((b,i)=>b.classList.toggle('on',i===(pos.i.s||0)));btns[pos.i.s||0].focus()}});
+let prevPad={};(function poll(){const g=(navigator.getGamepads?[...navigator.getGamepads()]:[]).find(Boolean);if(g){const cur={a:!!(g.buttons[0]&&g.buttons[0].pressed),b:!!(g.buttons[1]&&g.buttons[1].pressed),up:!!(g.buttons[12]&&g.buttons[12].pressed),down:!!(g.buttons[13]&&g.buttons[13].pressed)};
+ for(const k of newPresses(prevPad,cur)){if(k==='a')(document.querySelector('#app button.on')||document.querySelector('#app button')).click();else document.dispatchEvent(new KeyboardEvent('keydown',{key:{b:'Escape',up:'ArrowUp',down:'ArrowDown'}[k]}))}prevPad=cur}requestAnimationFrame(poll)})();
+show('title');
+</script></body></html>

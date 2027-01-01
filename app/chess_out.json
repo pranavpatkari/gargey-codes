@@ -1,0 +1,90 @@
+{
+"c1": [
+{
+"uci": "a1a8",
+"reply": null,
+"wrong": {
+"Ra7": "No check and no trap: Black calmly plays Kh8 and there is no mate next move.",
+"Kf2": "No check and no trap: Black calmly plays Kh8 and there is no mate next move."
+}
+}
+],
+"c2": [
+{
+"uci": "g5f7",
+"reply": null,
+"wrong": {
+"Ne6": "No check and no trap: Black calmly plays Rf8 and there is no mate next move.",
+"Nh3": "No check and no trap: Black calmly plays Rf8 and there is no mate next move."
+}
+}
+],
+"c3": [
+{
+"uci": "e7f8",
+"reply": null,
+"wrong": {
+"Qf7": "Stalemate! Black has no legal move but is NOT in check, so the game is a draw. A mate must give check.",
+"Qe5+": "It is check, but not mate: Black escapes with Kg8."
+}
+}
+],
+"c4": [
+{
+"uci": "a1a7",
+"reply": "e8f8",
+"replySan": "Kf8",
+"wrong": {
+"Rb8+": "It is check, but not mate: Black escapes with Kf7.",
+"Ra8+": "It is check, but not mate: Black escapes with Kf7."
+}
+},
+{
+"uci": "b2b8",
+"reply": null,
+"wrong": {
+"Ra8+": "It is check, but not mate: Black escapes with Kg7.",
+"Rh2": "No check and no trap: Black calmly plays Kg8 and there is no mate next move."
+}
+}
+],
+"c5": [
+{
+"uci": "e4f6",
+"reply": "a6a5",
+"replySan": "a5",
+"wrong": {
+"Rh7+": "Black answers Kxh7, capturing your piece, and the attack is over.",
+"Nd6": "No check and no trap: Black calmly plays Kg8 and there is no mate in time."
+}
+},
+{
+"uci": "b7h7",
+"reply": null,
+"wrong": {
+"Rb8+": "It is check, but not mate: Black escapes with Kg7.",
+"Ng4": "No check and no trap: Black calmly plays Kg8 and there is no mate next move."
+}
+}
+],
+"c6": [
+{
+"uci": "g4g7",
+"reply": null,
+"wrong": {
+"Bxg7": "No check and no trap: Black calmly plays h6 and there is no mate next move.",
+"Qh5": "No check and no trap: Black calmly plays Kh8 and there is no mate next move."
+}
+}
+],
+"c7": [
+{
+"uci": "d1d8",
+"reply": null,
+"wrong": {
+"Qa1+": "It is check, but not mate: Black escapes with Kb8.",
+"Qd7": "No check and no trap: Black calmly plays Kb8 and there is no mate next move."
+}
+}
+]
+}
